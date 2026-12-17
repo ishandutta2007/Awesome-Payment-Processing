@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a5b4fc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animation for floating particles -->
+    <style>
+      @keyframes float {
+        0%, 100% { transform: translateY(0) translateX(0); opacity: 0.6; }
+        25% { transform: translateY(-15px) translateX(5px); opacity: 0.9; }
+        50% { transform: translateY(-5px) translateX(-3px); opacity: 0.7; }
+        75% { transform: translateY(-12px) translateX(8px); opacity: 1; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; r: 3; }
+        50% { opacity: 0.8; r: 6; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 0; opacity: 0.2; }
+        100% { stroke-dashoffset: 40; opacity: 0.6; }
+      }
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { opacity: 0; transform: translateX(-100px); }
+        50% { opacity: 0.8; }
+        100% { opacity: 0; transform: translateX(100px); }
+      }
+      .particle { animation: float 8s ease-in-out infinite; }
+      .pulse-circle { animation: pulse 3s ease-in-out infinite; }
+      .flow-line { animation: flow 4s linear infinite; }
+      .rotate-shape { animation: rotate 20s linear infinite; transform-origin: center; }
+      .shimmer { animation: shimmer 3s ease-in-out infinite; }
+      .title-text { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 800; }
+      .subtitle-text { font-family: 'Inter', 'Segoe UI', sans-serif; font-weight: 400; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)" />
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(251,191,36,0.05)" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" />
+  
+  <!-- Animated flowing lines (background) -->
+  <g opacity="0.15">
+    <path class="flow-line" d="M0,80 Q300,60 600,80 Q900,100 1200,80" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="20,20" />
+    <path class="flow-line" d="M0,160 Q300,180 600,160 Q900,140 1200,160" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="30,15" style="animation-delay: -2s;" />
+    <path class="flow-line" d="M0,240 Q300,220 600,240 Q900,260 1200,240" fill="none" stroke="#fbbf24" stroke-width="1" stroke-dasharray="15,15" style="animation-delay: -1s;" />
+  </g>
+  
+  <!-- Floating particles -->
+  <g class="particles">
+    <circle class="particle pulse-circle" cx="150" cy="60" r="4" fill="#fbbf24" style="animation-delay: 0s;" />
+    <circle class="particle pulse-circle" cx="300" cy="40" r="3" fill="#818cf8" style="animation-delay: -1s;" />
+    <circle class="particle pulse-circle" cx="450" cy="70" r="5" fill="#fbbf24" style="animation-delay: -2s;" />
+    <circle class="particle pulse-circle" cx="600" cy="30" r="3" fill="#a5b4fc" style="animation-delay: -0.5s;" />
+    <circle class="particle pulse-circle" cx="750" cy= "55" r="4" fill="#fbbf24" style="animation-delay: -1.5s;" />
+    <circle class="particle pulse-circle" cx="900" cy="35" r="3" fill="#818cf8" style="animation-delay: -2.5s;" />
+    <circle class="particle pulse-circle" cx="1050" cy="65" r="4" fill="#fbbf24" style="animation-delay: -0.8s;" />
+    
+    <circle class="particle pulse-circle" cx="200" cy="200" r="3" fill="#818cf8" style="animation-delay: -0.3s;" />
+    <circle class="particle pulse-circle" cx="400" cy="220" r="4" fill="#fbbf24" style="animation-delay: -1.8s;" />
+    <circle class="particle pulse-circle" cx="550" cy="190" r="3" fill="#a5b4fc" style="animation-delay: -2.2s;" />
+    <circle class="particle pulse-circle" cx="700" cy="210" r="4" fill="#fbbf24" style="animation-delay: -0.6s;" />
+    <circle class="particle pulse-circle" cx="850" cy="180" r="3" fill="#818cf8" style="animation-delay: -1.2s;" />
+    <circle class="particle pulse-circle" cx="1000" cy="205" r="4" fill="#fbbf24" style="animation-delay: -2.8s;" />
+  </g>
+  
+  <!-- Rotating geometric shapes (subtle) -->
+  <g class="shapes" opacity="0.08">
+    <polygon class="rotate-shape" points="600,150 620,190 580,190" fill="#fbbf24" style="animation-duration: 30s;" />
+    <polygon class="rotate-shape" points="300,150 315,175 285,175" fill="#818cf8" style="animation-duration: 25s; animation-direction: reverse;" />
+    <polygon class="rotate-shape" points="900,150 915,175 885,175" fill="#fbbf24" style="animation-duration: 28s;" />
+    <rect class="rotate-shape" x="180" y="130" width="25" height="25" fill="#818cf8" rx="3" style="animation-duration: 35s;" />
+    <rect class="rotate-shape" x="1000" y="130" width="25" height="25" fill="#fbbf24" rx="3" style="animation-duration: 32s; animation-direction: reverse;" />
+  </g>
+  
+  <!-- Connection lines between particles (subtle network effect) -->
+  <g stroke="rgba(251,191,36,0.06)" stroke-width="0.5" fill="none">
+    <line x1="150" y1="60" x2="300" y2="40" />
+    <line x1="300" y1="40" x2="450" y2="70" />
+    <line x1="450" y1="70" x2="600" y2="30" />
+    <line x1="600" y1="30" x2="750" y2="55" />
+    <line x1="750" y1="55" x2="900" y2="35" />
+    <line x1="900" y1="35" x2="1050" y2="65" />
+  </g>
+  
+  <!-- Main content area - FOREGROUND (highest z-index) -->
+  <g>
+    <!-- Decorative left accent bar -->
+    <rect x="100" y="80" width="6" height="140" rx="3" fill="url(#titleGradient)" />
+    
+    <!-- Title -->
+    <text x="120" y="155" class="title-text" font-size="56" fill="url(#titleGradient)" text-anchor="start" dominant-baseline="middle" letter-spacing="1">Awesome Payment Processing</text>
+    
+    <!-- Subtitle -->
+    <text x="120" y="210" class="subtitle-text" font-size="22" fill="url(#subtitleGradient)" text-anchor="start" dominant-baseline="middle" letter-spacing="0.5">Curated SaaS &amp; Open-Source Payment Orchestration, Gateway Infrastructure &amp; Self-Hosted Stacks</text>
+    
+    <!-- Right side decorative elements -->
+    <g opacity="0.9">
+      <!-- Payment card icon -->
+      <g transform="translate(980, 120)">
+        <rect x="0" y="0" width="160" height="100" rx="12" fill="rgba(15,23,42,0.9)" stroke="#fbbf24" stroke-width="2" />
+        <rect x="20" y="20" width="60" height="12" rx="2" fill="#fbbf24" opacity="0.8" />
+        <rect x="20" y="45" width="120" height="8" rx="2" fill="#818cf8" opacity="0.6" />
+        <rect x="20" y="60" width="80" height="8" rx="2" fill="#818cf8" opacity="0.4" />
+        <rect x="20" y="75" width="100" height="8" rx="2" fill="#818cf8" opacity="0.3" />
+        <!-- Chip -->
+        <rect x="120" y="25" width="24" height="18" rx="2" fill="#fbbf24" />
+        <rect x="124" y="29" width="16" height="10" rx="1" fill="#1e1b4b" />
+      </g>
+      
+      <!-- Arrow flow -->
+      <g transform="translate(850, 160)">
+        <path d="M0,0 L40,0" stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round">
+          <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2s" repeatCount="indefinite" />
+        </path>
+        <polygon points="40,-6 52,0 40,6" fill="#fbbf24" />
+        <circle cx="20" cy="0" r="12" fill="none" stroke="#fbbf24" stroke-width="1" opacity="0.3">
+          <animate attributeName="r" from="0" to="20" dur="2s" repeatCount="indefinite" />
+          <animate attributeName="opacity" from="0.5" to="0" dur="2s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+    
+    <!-- Bottom tagline -->
+    <text x="600" y="275" font-family="Inter, sans-serif" font-size="14" fill="rgba(165,180,252,0.7)" text-anchor="middle" font-weight="500" letter-spacing="1.5">PAYMENT ORCHESTRATION • GATEWAY INFRASTRUCTURE • SELF-HOSTED STACKS</text>
+  </g>
+  
+  <!-- Shimmer overlay on title (foreground) -->
+  <rect x="120" y="115" width="500" height="50" fill="url(#titleGradient)" class="shimmer" mask="url(#titleMask)" />
+  
+  <!-- Mask for shimmer -->
+  <mask id="titleMask">
+    <text x="120" y="155" class="title-text" font-size="56" fill="white" text-anchor="start" dominant-baseline="middle" letter-spacing="1">Awesome Payment Processing</text>
+  </mask>
+</svg>
