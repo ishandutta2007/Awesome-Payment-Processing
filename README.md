@@ -92,6 +92,19 @@ The global **payment processing market** is estimated at **$1.5T+ TPV (2024)** a
 
 ---
 
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 🔗 **Sharing** with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this resource updated and maintained. Thank you! 🙏
+
+---
+
 ## 📈 Star History
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Payment-Processing&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Payment-Processing&type=date&legend=top-left)
 
