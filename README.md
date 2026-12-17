@@ -36,9 +36,9 @@ The global **payment processing market** is estimated at **$1.5T+ TPV (2024)** a
 ---
 
 ## 🔓 Open-Source GitHub Projects
-*Sorted by GitHub stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
-| Project | Stars | Language | Description |
+| Project | GitHub_Stars | Language | Description |
 |---------|-------|----------|-------------|
 | [Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch) | <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="Stars" /></a> | Rust | Open-source payments platform from Juspay (300M+ daily txns, $1T TPV). Payments Suite (orchestration, checkout, routing, retries) + Payment Modules (vault, reconciliation, cost observability). ~10K TPS, self-host or SaaS. |
 | [Medusa](https://github.com/medusajs/medusa) | <a href="https://github.com/medusajs/medusa/stargazers"><img src="https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white" alt="Stars" /></a> | TypeScript | Headless commerce engine with modular payment provider architecture. Supports Stripe, PayPal, Adyen, Klarna + custom providers. Extensible workflow engine for payment capture, refund, cancellation. |
@@ -51,7 +51,7 @@ The global **payment processing market** is estimated at **$1.5T+ TPV (2024)** a
 
 ### 🛠️ Additional Strong Open-Source Options
 
-| Project | Stars | Language | Description |
+| Project | GitHub_Stars | Language | Description |
 |---------|-------|----------|-------------|
 | [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) | <a href="https://github.com/juspay/hyperswitch-prism/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch-prism?style=social&color=white" alt="Stars" /></a> | Rust | Real-time payments analytics & observability for Hyperswitch. Metrics, tracing, alerting. |
 | [Spreedly](https://github.com/spreedly) | <a href="https://github.com/spreedly/stargazers"><img src="https://img.shields.io/github/stars/spreedly?style=social&color=white" alt="Stars" /></a> | Ruby | Payment orchestration platform (open-core). 100+ gateways, vault, 3DS, network tokens. |
@@ -76,7 +76,7 @@ The global **payment processing market** is estimated at **$1.5T+ TPV (2024)** a
 ## 🤝 How to Contribute
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing format)
-3. **Include**: name, link, 1–2 sentence description, SaaS or open-source, pricing/free tier (SaaS), stars (OSS)
+3. **Include**: name, link, 1–2 sentence description, SaaS or open-source, pricing/free tier (SaaS), GitHub_Stars (OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
